@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Harshith%20Ganjam&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CS%20%26%20AI%2FML%20Student%20%40%20VIT-AP%20University%2C%20Amaravati&descSize=16&descAlignY=62" width="100%" alt="Harshith Ganjam header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B26,50:3D59A1,100:6E56CF&height=180&section=header&text=Harshith%20Ganjam&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CS%20%C2%B7%20AI%2FML%20Student%20%40%20VIT-AP%20University%2C%20Amaravati&descSize=16&descAlignY=62" width="100%" alt="Harshith Ganjam header banner" />
 
   <br>
 
@@ -158,6 +158,6 @@ flowchart LR
 
   <br><br>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B26,50:3D59A1,100:6E56CF&height=120&section=footer" width="100%" alt="footer banner" />
 
 </div>
