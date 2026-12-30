@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Harshith%20Ganjam&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CS%20%26%20AI%2FML%20Student%20%E2%80%A2%20Applied%20ML%20%26%20Human-Centered%20Software&descSize=16&descAlignY=62" width="100%" alt="Harshith Ganjam header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Harshith%20Ganjam&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CS%20%26%20AI%2FML%20Student%20%40%20VIT-AP%20University%2C%20Amaravati&descSize=16&descAlignY=62" width="100%" alt="Harshith Ganjam header banner" />
 
   <br>
 
@@ -26,7 +26,7 @@
 
 ## About Me
 
-I'm **Harshith Ganjam**, a **CS & AI/ML student** building practical machine learning and human-centered software.
+I'm **Harshith Ganjam**, a **CS & AI/ML student** at **VIT-AP University, Amaravati**, building practical machine learning and human-centered software.
 
 - 🔭 **Currently building:** [CareGesture](https://github.com/harshithganjam-prog/CareGesture) — a privacy-first assistive communication platform combining hand-gesture recognition and caregiver workflows.
 - 🧠 **Exploring:** Applied Machine Learning, Artificial Intelligence, and real-time Computer Vision pipelines.
@@ -116,6 +116,34 @@ flowchart LR
 
 ---
 
+## Connect
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/harshith-ganjam-16a9273a1">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-1A1B26?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:harshithganjam@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1A1B26?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/harshithganjam-prog">
+    <img src="https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  </a>
+
+  <br><br>
+
+  <samp>
+    🎓 VIT-AP University, Amaravati
+    &nbsp;•&nbsp;
+    <a href="mailto:harshithganjam@gmail.com">harshithganjam@gmail.com</a>
+  </samp>
+
+</div>
+
+---
+
 <div align="center">
 
   <br>
@@ -125,8 +153,6 @@ flowchart LR
   <br>
 
   <samp>
-    <a href="https://github.com/harshithganjam-prog">github.com/harshithganjam-prog</a>
-    &nbsp;•&nbsp;
     Last Updated: December 2026
   </samp>
 
